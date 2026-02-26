@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+     <link herf="C:\Users\sarik\OneDrive\Desktop\fsd6\assignment\work.html"><link>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #1e293b;
+        }
+
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 10%;
+            gap: 50px;
+        }
+
+        .container img {
+            width: 450px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .description {
+            max-width: 500px;
+        }
+
+        .description h1 {
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+
+        .description p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #475569;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MyLogo</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Work</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.4yUDBBDchL7-jky7uMtH8gHaDt?pid=Api&P=0&h=180" alt="Nature Landscape">
+        <div class="description">
+            <h1>ABES ENGINEERING COLLEGE</h1>
+            <p></p>
+        </div>
+    </section>
+
+</body>
+</html>
+
+
+
